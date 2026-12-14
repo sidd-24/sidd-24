@@ -26,6 +26,8 @@
 
 | Project | What it does | Result |
 | :--- | :--- | :--- |
+| **[order-to-erp-agent](https://github.com/sidd-24/order-to-erp-agent)** | LLM agent that turns customer order e-mails and PDF purchase orders (German and English) into ERP orders. Clean orders are booked automatically; anything doubtful waits for a person. | **0** unsafe auto-approvals, 98.9 % correct decisions on 93 test documents |
+| **[agent-regression-ci](https://github.com/sidd-24/agent-regression-ci)** | Regression testing for LLM agents in CI: YAML scenarios run several times against a saved baseline, and a pull request comment lists what got worse. | 41 tests · CI |
 | **[it-service-desk-triage](https://github.com/sidd-24/it-service-desk-triage)** | ITIL ticket triage API: an LLM judges category, impact and urgency; fixed rules set priority, resolver group and SLA deadlines. English and German tickets. | **0 of 16** P1/P2 incidents under-called (keyword baseline: 12) |
 | **[policy-compliance-rag](https://github.com/sidd-24/policy-compliance-rag)** | Q&A over company policies, GDPR, the AI Act and NIS2. Every answer cites document, page and section; questions the policies don't cover are refused. | 25/25 answers correct and cited, 8/8 uncovered questions refused |
 | **[resume-screener-eu-ai-act](https://github.com/sidd-24/resume-screener-eu-ai-act)** | Ranks CVs against a job description but never decides: anonymisation before the LLM call, evidence-checked claims, audit log, built for the EU AI Act's high-risk rules. | 53 tests · CI |
@@ -109,7 +111,7 @@
 **💼 Industry Experience**
 
 - **Cognizant** | *Programmer Analyst (Prompt Engineer)* | `Apr 2023 – Sep 2024` *(Pune, India)*
-  - Built context-aware enterprise chatbots with LangChain and Azure OpenAI, cutting response latency by **40%** through prompt optimization and workflow automation.
+  - Built context-aware enterprise chatbots with LangChain and Azure OpenAI, integrating retrieval-augmented workflows to cut employee internal inquiry response times by **40%**.
   - Deployed GenAI solutions on Azure Cloud with function calling, real-time retrieval and risk-control guardrails.
   - Designed and tested Python AI/ML pipelines across the Agile SDLC.
 - **Cognizant** | *Data Integration Intern* | `Mar 2022 – Sep 2022` *(Pune, India)*
