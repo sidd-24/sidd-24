@@ -56,10 +56,10 @@
 
 | Project | What it does | Result |
 | :--- | :--- | :--- |
-| **[db-delay-tracker](https://github.com/sidd-24/db-delay-tracker)** | Deutsche Bahn punctuality pipeline for Nürnberg, Fürth, Erlangen and Bamberg: DuckDB extract from a national archive, dbt models with data tests, monthly scheduled refresh. | 1.57M train stops · 20 dbt tests |
-| **[job-skill-tracker](https://github.com/sidd-24/job-skill-tracker)** | Daily pipeline that collects German job postings and extracts skills, seniority and language requirements, with an auto-updated report. | Runs daily · 47 tests |
+| **[db-delay-tracker](https://github.com/sidd-24/db-delay-tracker)** | Deutsche Bahn punctuality pipeline for Nürnberg, Fürth, Erlangen and Bamberg: DuckDB extract from a national archive, dbt models with data tests, monthly scheduled refresh. | 1.6M train stops · 13 dbt data tests |
+| **[job-skill-tracker](https://github.com/sidd-24/job-skill-tracker)** | Daily pipeline that collects German job postings and extracts skills, seniority and language requirements, with an auto-updated report. | Runs daily · 48 tests |
 | **[energy-market-airflow-etl](https://github.com/sidd-24/energy-market-airflow-etl)** | Airflow pipeline for the German electricity market (SMARD): idempotent daily loads, data-quality checks, cheapest hours for energy-intensive production. | Load shifting would have cut a 2 MW job's October energy cost by **35 %** |
-| **[kg-etl-pipeline](https://github.com/sidd-24/kg-etl-pipeline)** | ETL from JSON, YAML and XML into an RDF knowledge graph, with Pydantic validation and a FastAPI interface. | 13 tests · CI |
+| **[kg-etl-pipeline](https://github.com/sidd-24/kg-etl-pipeline)** | ETL from JSON, YAML and XML into an RDF knowledge graph, with Pydantic validation and a FastAPI interface. | 22 tests · CI |
 
 ### 📈 Machine Learning & Data Science
 
@@ -68,16 +68,16 @@
 | **[credit-default-model](https://github.com/sidd-24/credit-default-model)** | Default risk for 30,000 credit card customers: baselines, tuned LightGBM, calibration, a threshold set by business cost, SHAP, MLflow and a model card. | AUC 0.784 · cost **17 %** below the analyst rule |
 | **[demand-forecast](https://github.com/sidd-24/demand-forecast)** | 28-day sales forecasts for 3,049 Walmart products (M5), backtested on three earlier windows against simple baselines. | Store-level error **6.8 %** vs 15.1 % for a 28-day average |
 | **[german-news-classifier](https://github.com/sidd-24/german-news-classifier)** | Fine-tuned German BERT vs a TF-IDF baseline on 10,000 news articles, compared on accuracy, speed, size and error types. | **90.7 %** vs 87.1 % accuracy, at 620× the CPU cost |
-| **[dax-risk-monitor](https://github.com/sidd-24/dax-risk-monitor)** | Weekly 99 % Value-at-Risk for 15 DAX stocks: historical simulation, EWMA, GARCH and filtered historical simulation, backtested over 20 years with Kupiec, Christoffersen and Basel traffic-light tests. Refreshes every week. | Only filtered HS passes: **15** exceptions vs 10.4 expected |
+| **[dax-risk-monitor](https://github.com/sidd-24/dax-risk-monitor)** | Weekly 99 % Value-at-Risk for 15 DAX stocks: historical simulation, EWMA, GARCH and filtered historical simulation, backtested over 20 years with Kupiec, Christoffersen and Basel traffic-light tests. Refreshes every week. | Only filtered HS passes the Kupiec test · refreshes weekly |
 | **[industry4-semiconductor-quality-monitoring](https://github.com/sidd-24/industry4-semiconductor-quality-monitoring)** | Early warning for failing wafers on real fab data (UCI SECOM): PCA monitoring, autoencoder and Isolation Forest, with sensor root-cause hints. | **~2×** more failures caught than random inspection |
-| **[f1-race-predictor](https://github.com/sidd-24/f1-race-predictor)** | Predicts Formula 1 finishing positions from qualifying, championship standings, recent form and track history (FastF1 data), with Random Forest and XGBoost. | Matches the strong "finish = grid" baseline (Spearman 0.63 vs 0.62) |
-| **[FLM](https://github.com/sidd-24/FLM)** | Federated learning on non-IID data: a centralised PyTorch model vs synchronous (FedProx) and asynchronous (FedAsync) training across 6 clients. | Centralised vs federated comparison |
+| **[f1-race-predictor](https://github.com/sidd-24/f1-race-predictor)** | Predicts Formula 1 finishing positions from qualifying, championship standings, recent form and track history (FastF1 data), with Random Forest and XGBoost. | About as good as "finish = grid" (Spearman 0.66 vs 0.64; the grid wins on MAE) |
+| **[FLM](https://github.com/sidd-24/FLM)** | University team project: federated learning (Flower, PyTorch) on non-IID data across 6 clients, full vs partial client participation, compared with centralised training. | Team project · partial participation is unstable on non-IID data |
 
 ### 📊 Data Analytics & BI
 
 | Project | What it does | Result |
 | :--- | :--- | :--- |
-| **[retail-sales-powerbi](https://github.com/sidd-24/retail-sales-powerbi)** | Power BI sales dashboard on 1 million real retail transactions: cleaned star schema, DAX measures, cohort retention. | Revenue +2.5 % driven by order size, not order count |
+| **[retail-sales-powerbi](https://github.com/sidd-24/retail-sales-powerbi)** | Power BI data model on 1 million real retail transactions: cleaned star schema, 20 DAX measures, cohort retention (report pages in progress). | Revenue +2.5 % driven by order size, not order count |
 | **[controlling-report](https://github.com/sidd-24/controlling-report)** | Monthly controlling report from SAP cost exports: reconciliation, data checks, budget vs actual vs prior year, red/amber/green status and written commentary in Excel. | Every file reconciled · 19 tests |
 | **[IT-asset-compliance-tracker](https://github.com/sidd-24/IT-asset-compliance-tracker)** | Excel IT asset register with Python automation: ISO 27001 evidence packs, end-of-life checks and licence reconciliation. | Audit-ready Excel evidence pack |
 | **[email-ab-test](https://github.com/sidd-24/email-ab-test)** | Analysis of a randomised e-mail experiment with 64,000 customers: significance tests, multiple-testing correction, power analysis and a decision memo. | **+$0.77** revenue per customer vs no e-mail |
@@ -88,14 +88,14 @@
 | :--- | :--- | :--- |
 | **[order-automation-case-study](https://github.com/sidd-24/order-automation-case-study)** | PRD for an order-entry AI agent: users, success metrics, phased rollout, risks (GDPR, works council) and an Excel business case. | **€89k** a year, 8-month payback |
 | **[sample-tracker](https://github.com/sidd-24/sample-tracker)** | Excel tracker for product development samples with a dashboard and data checks, plus an auto-generated weekly PowerPoint status deck. | Weekly deck in one command |
-| **[IT-governance-status-reporter](https://github.com/sidd-24/IT-governance-status-reporter)** | Turns Jira tickets into PMO reports: KPI trends, RAG status and a one-page steering committee PDF. | Jira Cloud or offline demo |
+| **[IT-governance-status-reporter](https://github.com/sidd-24/IT-governance-status-reporter)** | Turns Jira tickets into PMO reports: KPI trends, RAG status and a one-page steering committee PDF. | Validated on a live Jira Cloud sandbox |
 | **[ai-use-case-assessment-eu-ai-act](https://github.com/sidd-24/ai-use-case-assessment-eu-ai-act)** | Prioritises AI use cases by value and feasibility, then checks each against EU AI Act risk tiers and GDPR. | Portfolio matrix and steering one-pager |
 
 ### 🧪 Software Testing & QA
 
 | Project | What it does | Result |
 | :--- | :--- | :--- |
-| **[qa-coverage-tool](https://github.com/sidd-24/qa-coverage-tool)** | Generates test scenarios from feature descriptions with an LLM, tracks coverage gaps, and runs Python and TypeScript regression suites. | pytest + Jest in CI |
+| **[qa-coverage-tool](https://github.com/sidd-24/qa-coverage-tool)** | Python and TypeScript regression suites for an auth module (100 % line coverage), an LLM CLI that drafts tests for review, and a coverage-gap tracker. | pytest + Jest in CI |
 | **[playwright-e2e-suite](https://github.com/sidd-24/playwright-e2e-suite)** | End-to-end browser tests for a web app with Playwright and pytest: creating, editing, filtering and deleting items. | Runs in GitHub Actions |
 
 ---
