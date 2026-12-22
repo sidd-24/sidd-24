@@ -44,7 +44,7 @@
 | Project | What it does | Result |
 | :--- | :--- | :--- |
 | **[order-to-erp-agent](https://github.com/sidd-24/order-to-erp-agent)** | LLM agent that turns customer order e-mails and PDF purchase orders (German and English) into ERP orders. Clean orders are booked automatically; anything doubtful waits for a person. | **0** unsafe auto-approvals, 98.9 % correct decisions on 93 test documents |
-| **[agent-regression-ci](https://github.com/sidd-24/agent-regression-ci)** | Regression testing for LLM agents in CI: YAML scenarios run several times against a saved baseline, and a pull request comment lists what got worse. | 41 tests · CI |
+| **[agent-regression-ci](https://github.com/sidd-24/agent-regression-ci)** | Regression testing for LLM agents in CI: YAML scenarios run several times against a saved baseline, and a pull request comment lists what got worse. | 42 tests · CI |
 | **[it-service-desk-triage](https://github.com/sidd-24/it-service-desk-triage)** | ITIL ticket triage API: an LLM judges category, impact and urgency; fixed rules set priority, resolver group and SLA deadlines. English and German tickets. | **0 of 16** P1/P2 incidents under-called (keyword baseline: 12) |
 | **[policy-compliance-rag](https://github.com/sidd-24/policy-compliance-rag)** | Q&A over company policies, GDPR, the AI Act and NIS2. Every answer cites document, page and section; questions the policies don't cover are refused. | 25/25 answers correct and cited, 8/8 uncovered questions refused |
 | **[resume-screener-eu-ai-act](https://github.com/sidd-24/resume-screener-eu-ai-act)** | Ranks CVs against a job description but never decides: anonymisation before the LLM call, evidence-checked claims, audit log, built for the EU AI Act's high-risk rules. | 53 tests · CI |
