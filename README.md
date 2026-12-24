@@ -77,7 +77,7 @@
 
 | Project | What it does | Result |
 | :--- | :--- | :--- |
-| **[retail-sales-powerbi](https://github.com/sidd-24/retail-sales-powerbi)** | Power BI data model on 1 million real retail transactions: cleaned star schema, 20 DAX measures, cohort retention (report pages in progress). | Revenue +2.5 % driven by order size, not order count |
+| **[retail-sales-powerbi](https://github.com/sidd-24/retail-sales-powerbi)** | Four-page Power BI report on 1 million real retail transactions: cleaned star schema, 20 DAX measures checked against Python, cohort retention. | Revenue +2.5 % driven by order size, not order count |
 | **[controlling-report](https://github.com/sidd-24/controlling-report)** | Monthly controlling report from SAP cost exports: reconciliation, data checks, budget vs actual vs prior year, red/amber/green status and written commentary in Excel. | Every file reconciled · 19 tests |
 | **[IT-asset-compliance-tracker](https://github.com/sidd-24/IT-asset-compliance-tracker)** | Excel IT asset register with Python automation: ISO 27001 evidence packs, end-of-life checks and licence reconciliation. | Audit-ready Excel evidence pack |
 | **[email-ab-test](https://github.com/sidd-24/email-ab-test)** | Analysis of a randomised e-mail experiment with 64,000 customers: significance tests, multiple-testing correction, power analysis and a decision memo. | **+$0.77** revenue per customer vs no e-mail |
