@@ -44,11 +44,11 @@
 | Project | What it does | Result |
 | :--- | :--- | :--- |
 | **[order-to-erp-agent](https://github.com/sidd-24/order-to-erp-agent)** | LLM agent that turns customer order e-mails and PDF purchase orders (German and English) into ERP orders. Clean orders are booked automatically; anything doubtful waits for a person. | **0** unsafe auto-approvals, 98.9 % correct decisions on 93 test documents |
-| **[agent-regression-ci](https://github.com/sidd-24/agent-regression-ci)** | Regression testing for LLM agents in CI: YAML scenarios run several times against a saved baseline, and a pull request comment lists what got worse. | 42 tests · CI |
+| **[agent-regression-ci](https://github.com/sidd-24/agent-regression-ci)** | Regression testing for LLM agents in CI: YAML scenarios run several times against a saved baseline, and a pull request comment lists what got worse. | 50 tests · CI |
 | **[it-service-desk-triage](https://github.com/sidd-24/it-service-desk-triage)** | ITIL ticket triage API: an LLM judges category, impact and urgency; fixed rules set priority, resolver group and SLA deadlines. English and German tickets. | **0 of 16** P1/P2 incidents under-called (keyword baseline: 12) |
 | **[policy-compliance-rag](https://github.com/sidd-24/policy-compliance-rag)** | Q&A over company policies, GDPR, the AI Act and NIS2. Every answer cites document, page and section; questions the policies don't cover are refused. | 25/25 answers correct and cited, 8/8 uncovered questions refused |
-| **[resume-screener-eu-ai-act](https://github.com/sidd-24/resume-screener-eu-ai-act)** | Ranks CVs against a job description but never decides: anonymisation before the LLM call, evidence-checked claims, audit log, built for the EU AI Act's high-risk rules. | 53 tests · CI |
-| **[it-ops-compliance-assistant](https://github.com/sidd-24/it-ops-compliance-assistant)** | LangGraph agent for IT operations and ISO 27001, using role-restricted MCP tools, with audit logging and human-approved ticket drafts. | 43 tests · CI |
+| **[resume-screener-eu-ai-act](https://github.com/sidd-24/resume-screener-eu-ai-act)** | Ranks CVs against a job description but never decides: anonymisation before the LLM call, evidence-checked claims, audit log, built for the EU AI Act's high-risk rules. | 70 tests · CI |
+| **[it-ops-compliance-assistant](https://github.com/sidd-24/it-ops-compliance-assistant)** | LangGraph agent for IT operations and ISO 27001, using role-restricted MCP tools, with audit logging and human-approved ticket drafts. | 49 tests · CI |
 | **[llm-agent](https://github.com/sidd-24/llm-agent)** | Tool-calling agent (LangChain + Groq) that chooses between web search, Wikipedia and a calculator to answer questions. | Handles failing tools gracefully |
 | **[n8n-llm-automation](https://github.com/sidd-24/n8n-llm-automation)** | Low-code workflow: support requests arrive by webhook, an LLM classifies and summarises them, urgent ones are routed to an external API. | No-code / low-code automation |
 
@@ -57,7 +57,7 @@
 | Project | What it does | Result |
 | :--- | :--- | :--- |
 | **[db-delay-tracker](https://github.com/sidd-24/db-delay-tracker)** | Deutsche Bahn punctuality pipeline for Nürnberg, Fürth, Erlangen and Bamberg: DuckDB extract from a national archive, dbt models with data tests, monthly scheduled refresh. | 1.6M train stops · 13 dbt data tests |
-| **[job-skill-tracker](https://github.com/sidd-24/job-skill-tracker)** | Daily pipeline that collects German job postings and extracts skills, seniority and language requirements, with an auto-updated report. | Runs daily · 48 tests |
+| **[job-skill-tracker](https://github.com/sidd-24/job-skill-tracker)** | Daily pipeline that collects German job postings and extracts skills, seniority and language requirements, with an auto-updated report. | Runs daily · 63 tests |
 | **[energy-market-airflow-etl](https://github.com/sidd-24/energy-market-airflow-etl)** | Airflow pipeline for the German electricity market (SMARD): idempotent daily loads, data-quality checks, cheapest hours for energy-intensive production. | Load shifting would have cut a 2 MW job's October energy cost by **35 %** |
 | **[kg-etl-pipeline](https://github.com/sidd-24/kg-etl-pipeline)** | ETL from JSON, YAML and XML into an RDF knowledge graph, with Pydantic validation and a FastAPI interface. | 22 tests · CI |
 
@@ -70,7 +70,7 @@
 | **[german-news-classifier](https://github.com/sidd-24/german-news-classifier)** | Fine-tuned German BERT vs a TF-IDF baseline on 10,000 news articles, compared on accuracy, speed, size and error types. | **90.7 %** vs 87.1 % accuracy, at 620× the CPU cost |
 | **[dax-risk-monitor](https://github.com/sidd-24/dax-risk-monitor)** | Weekly 99 % Value-at-Risk for 15 DAX stocks: historical simulation, EWMA, GARCH and filtered historical simulation, backtested over 20 years with Kupiec, Christoffersen and Basel traffic-light tests. Refreshes every week. | Only filtered HS passes the Kupiec test · refreshes weekly |
 | **[industry4-semiconductor-quality-monitoring](https://github.com/sidd-24/industry4-semiconductor-quality-monitoring)** | Early warning for failing wafers on real fab data (UCI SECOM): PCA monitoring, autoencoder and Isolation Forest, with sensor root-cause hints. | **~2×** more failures caught than random inspection |
-| **[f1-race-predictor](https://github.com/sidd-24/f1-race-predictor)** | Predicts Formula 1 finishing positions from qualifying, championship standings, recent form and track history (FastF1 data), with Random Forest and XGBoost. | About as good as "finish = grid" (Spearman 0.66 vs 0.64; the grid wins on MAE) |
+| **[f1-race-predictor](https://github.com/sidd-24/f1-race-predictor)** | Predicts Formula 1 finishing positions from qualifying, championship standings, recent form and track history (FastF1 data), with Random Forest and XGBoost. | About as good as "finish = grid" (Spearman 0.65 vs 0.64; the grid wins on MAE) |
 | **[FLM](https://github.com/sidd-24/FLM)** | University team project: federated learning (Flower, PyTorch) on non-IID data across 6 clients, full vs partial client participation, compared with centralised training. | Team project · partial participation is unstable on non-IID data |
 
 ### 📊 Data Analytics & BI
