@@ -78,6 +78,7 @@
 | Project | What it does | Result |
 | :--- | :--- | :--- |
 | **[retail-sales-powerbi](https://github.com/sidd-24/retail-sales-powerbi)** | Four-page Power BI report on 1 million real retail transactions: cleaned star schema, 20 DAX measures checked against Python, cohort retention. | Revenue +2.5 % driven by order size, not order count |
+| **[german-trade-powerbi](https://github.com/sidd-24/german-trade-powerbi)** | Seven-page Power BI report on Germany's exports and imports for every month since 2000 (6 million rows from Eurostat): five crises compared on one scale, from the 2008 crash to the US tariffs. | Export growth since 2019 is a price effect: +18 % in euros, −2 % at 2019 prices |
 | **[controlling-report](https://github.com/sidd-24/controlling-report)** | Monthly controlling report from SAP cost exports: reconciliation, data checks, budget vs actual vs prior year, red/amber/green status and written commentary in Excel. | Every file reconciled · 19 tests |
 | **[IT-asset-compliance-tracker](https://github.com/sidd-24/IT-asset-compliance-tracker)** | Excel IT asset register with Python automation: ISO 27001 evidence packs, end-of-life checks and licence reconciliation. | Audit-ready Excel evidence pack |
 | **[email-ab-test](https://github.com/sidd-24/email-ab-test)** | Analysis of a randomised e-mail experiment with 64,000 customers: significance tests, multiple-testing correction, power analysis and a decision memo. | **+$0.77** revenue per customer vs no e-mail |
@@ -110,12 +111,15 @@
 
 **💼 Industry Experience**
 
-- **Cognizant** | *Programmer Analyst (Prompt Engineer)* | `Apr 2023 – Sep 2024` *(Pune, India)*
-  - Built context-aware enterprise chatbots with LangChain and Azure OpenAI, integrating retrieval-augmented workflows to cut employee internal inquiry response times by **40%**.
-  - Deployed GenAI solutions on Azure Cloud with function calling, real-time retrieval and risk-control guardrails.
-  - Designed and tested Python AI/ML pipelines across the Agile SDLC.
-- **Cognizant** | *Data Integration Intern* | `Mar 2022 – Sep 2022` *(Pune, India)*
-  - Developed automated data ingestion and validation pipelines with Python, SQL and shell scripting for large-scale data processing.
+- **Cognizant** | *Software Engineer (GenAI / Data)* | `Apr 2023 – Sep 2024` *(Pune, India)*
+  - Developed an enterprise AI chatbot utilizing LangChain and Azure OpenAI, integrating retrieval-augmented workflows to cut employee internal inquiry response times by **40%**.
+  - Architected and deployed scalable REST endpoints on Azure Cloud, implementing structured function calling and dynamic tool invocation to handle complex multi-step user requests.
+  - Built end-to-end Python data and machine learning pipelines, handling data extraction, schema validation, and model evaluation under an Agile SDLC workflow.
+  - Collaborated with product owners and cross-functional engineering teams to scope and validate generative AI Proof-of-Concepts (PoCs), translating business requirements into production-ready architectures.
+- **Cognizant** | *Intern - Data Integration* | `Mar 2022 – Sep 2022` *(Pune, India)*
+  - Assisted in building and testing automated ETL data pipelines using Python and MySQL, improving data ingestion reliability and reducing manual data entry errors.
+  - Authored Python and Bash/Shell scripts to automate repetitive data cleaning, validation checks, and routine file transformation workflows across large datasets.
+  - Monitored pipeline execution logs, debugged data integration failures alongside senior engineers, and documented pipeline schemas for operational handover.
 
 ---
 
